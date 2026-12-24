@@ -13,6 +13,7 @@ Group project (The Gearheads) at the University of Idaho: a robotic shooting-gal
 
 - `Scoreboard_and_four_targets/` — scoreboard and four-target control firmware
 - `Gearheads-Final-Presentation.pptx` — final project presentation
+- `Gearheads-Final-Presentation.pdf` — PDF version for previewing on GitHub
 
 ## Author
 
